@@ -1,4 +1,4 @@
-# ticketing-system-docs
+# Ticketing System Architecture
 
 ## Database relations
 ```mermaid
