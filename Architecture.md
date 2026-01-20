@@ -1,6 +1,4 @@
-# Ticketing System Architecture
-
-## Database relations
+# Database relations
 ```mermaid
 erDiagram
     User {
